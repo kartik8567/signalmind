@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+# downloaded or generated, not source
+*.pt
+!models/density_cnn.pt
+data/raw/
+results/detect/
+runs/
+*.mp4

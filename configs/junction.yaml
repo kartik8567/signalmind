@@ -1,0 +1,8 @@
+# Where each approach's queue sits in the camera image, as polygons in normalised
+# coordinates (x, y from 0 to 1, origin top-left). Draw these once per camera.
+# This default suits a high overhead view with north at the top of the frame.
+approaches:
+  north: [[0.42, 0.00], [0.58, 0.00], [0.58, 0.38], [0.42, 0.38]]
+  east:  [[0.62, 0.40], [1.00, 0.40], [1.00, 0.60], [0.62, 0.60]]
+  south: [[0.42, 0.62], [0.58, 0.62], [0.58, 1.00], [0.42, 1.00]]
+  west:  [[0.00, 0.40], [0.38, 0.40], [0.38, 0.60], [0.00, 0.60]]
